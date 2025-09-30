@@ -192,8 +192,9 @@ Just send me a PDF file and wait for the results!
 def main():
     """Main function to run the bot"""
     # Get bot token from environment variable
-    BOT_TOKEN = os.getenv('TELEGRAM_BOT_TOKEN')
-    
+    BOT_TOKEN = os.getenv("TELEGRAM_TOKEN")
+    print(BOT_TOKEN)
+
     if not BOT_TOKEN:
         print("Error: TELEGRAM_BOT_TOKEN eis not Provided in environment variables.")
         print("Get your token from @BotFather and try fixing the bug")
